@@ -1,8 +1,15 @@
-<svg width="300" height="165" viewBox="0 0 300 165" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="titleId descId">
-    <title id="titleId">Most Used Languages</title>
-    <desc id="descId">Languages across TS Community repositories</desc>
-    <style>.header{font:600 18px 'Segoe UI',Ubuntu,Sans-Serif;fill:#A981FF}.name{font:400 11px 'Segoe UI',Ubuntu,Sans-Serif;fill:#C3D1D9}.stagger{opacity:0;animation:fade .35s ease-in-out forwards}.bar{animation:grow .9s ease-in-out forwards;transform-origin:left}@keyframes fade{from{opacity:0}to{opacity:1}}@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}</style>
-    <rect x=".5" y=".5" width="299" height="164" rx="5" fill="#0D1117"/>
-    <text class="header" x="25" y="35">Most Used Languages</text>
-    <g transform="translate(25 55)"><rect x="0" y="0" width="250" height="8" rx="4" fill="#30363D"/><rect class="bar" x="0.00" y="0" width="165.17" height="8" fill="#F1E05A"/><rect class="bar" x="165.17" y="0" width="46.27" height="8" fill="#3178C6"/><rect class="bar" x="211.44" y="0" width="29.48" height="8" fill="#E34C26"/><rect class="bar" x="240.92" y="0" width="6.96" height="8" fill="#563D7C"/><g class="stagger" style="animation-delay:450ms" transform="translate(0 0)"><circle cx="5" cy="32" r="5" fill="#F1E05A"/><text class="name" x="15" y="36">JavaScript · 66.1%</text></g><g class="stagger" style="animation-delay:600ms" transform="translate(150 0)"><circle cx="5" cy="32" r="5" fill="#3178C6"/><text class="name" x="15" y="36">TypeScript · 18.5%</text></g><g class="stagger" style="animation-delay:750ms" transform="translate(0 32)"><circle cx="5" cy="32" r="5" fill="#E34C26"/><text class="name" x="15" y="36">HTML · 11.8%</text></g><g class="stagger" style="animation-delay:900ms" transform="translate(150 32)"><circle cx="5" cy="32" r="5" fill="#563D7C"/><text class="name" x="15" y="36">CSS · 2.8%</text></g></g>
-  </svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="192" viewBox="0 0 400 192" role="img" aria-labelledby="title desc">
+<title id="title">Lenguajes más utilizados</title><desc id="desc">JavaScript: 66.1%, TypeScript: 18.5%, HTML: 11.8%, CSS: 2.8%, Python: 0.8%</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0D1117"/><stop offset="1" stop-color="#151C2E"/></linearGradient><linearGradient id="accent"><stop stop-color="#1F6FEB"/><stop offset="1" stop-color="#A981FF"/></linearGradient></defs>
+<rect x=".5" y=".5" width="399" height="191" rx="12" fill="url(#bg)" stroke="#30363D"/>
+<rect x="18" y="20" width="3" height="32" rx="1.5" fill="url(#accent)"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="30" y="30" font-size="10" font-weight="700" letter-spacing="1.6" fill="#A5B9EC">GITHUB · DISTRIBUCIÓN DE CÓDIGO</text>
+<text x="30" y="50" font-size="18" font-weight="700" fill="#F0F6FC">Lenguajes más utilizados</text>
+<path d="M18 64H382" stroke="#30363D"/>
+<defs><clipPath id="bar"><rect x="18" y="80" width="364" height="9" rx="4.5"/></clipPath></defs><rect x="18" y="80" width="364" height="9" rx="4.5" fill="#30363D"/><g clip-path="url(#bar)"><rect x="18.00" y="80" width="240.49" height="9" fill="#F1E05A"/><rect x="258.49" y="80" width="67.36" height="9" fill="#3178C6"/><rect x="325.86" y="80" width="42.93" height="9" fill="#E34C26"/><rect x="368.78" y="80" width="10.13" height="9" fill="#563D7C"/><rect x="378.92" y="80" width="3.08" height="9" fill="#3572A5"/></g><circle cx="22" cy="107" r="4" fill="#F1E05A"/><text x="32" y="111" font-size="11" fill="#C9D1D9">JavaScript</text><text x="187" y="111" text-anchor="end" font-size="11" font-weight="600" fill="#E6EDF3">66,1%</text>
+<circle cx="206" cy="107" r="4" fill="#3178C6"/><text x="216" y="111" font-size="11" fill="#C9D1D9">TypeScript</text><text x="371" y="111" text-anchor="end" font-size="11" font-weight="600" fill="#E6EDF3">18,5%</text>
+<circle cx="22" cy="131" r="4" fill="#E34C26"/><text x="32" y="135" font-size="11" fill="#C9D1D9">HTML</text><text x="187" y="135" text-anchor="end" font-size="11" font-weight="600" fill="#E6EDF3">11,8%</text>
+<circle cx="206" cy="131" r="4" fill="#563D7C"/><text x="216" y="135" font-size="11" fill="#C9D1D9">CSS</text><text x="371" y="135" text-anchor="end" font-size="11" font-weight="600" fill="#E6EDF3">2,8%</text>
+<circle cx="22" cy="155" r="4" fill="#3572A5"/><text x="32" y="159" font-size="11" fill="#C9D1D9">Python</text><text x="187" y="159" text-anchor="end" font-size="11" font-weight="600" fill="#E6EDF3">0,8%</text>
+</g></svg>
