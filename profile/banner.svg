@@ -1,43 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-labelledby="title desc">
-  <title id="title">TS Community Brawl</title>
-  <desc id="desc">Comunidad, competición y desarrollo.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="96" viewBox="0 0 1000 96" preserveAspectRatio="xMidYMid meet" role="presentation">
   <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1000" y2="240" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#0D1117"/>
-      <stop offset=".55" stop-color="#111D35"/>
-      <stop offset="1" stop-color="#241B49"/>
+    <linearGradient id="brand" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#142C35"/>
+      <stop offset=".38" stop-color="#176B59"/>
+      <stop offset=".72" stop-color="#2363AA"/>
+      <stop offset="1" stop-color="#5865F2"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#1F6FEB"/>
-      <stop offset=".55" stop-color="#5865F2"/>
-      <stop offset="1" stop-color="#A981FF"/>
+    <linearGradient id="highlight" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#28C58B" stop-opacity=".4"/>
+      <stop offset=".52" stop-color="#79C6FF" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#A9B2FF" stop-opacity=".75"/>
     </linearGradient>
-    <radialGradient id="glow">
-      <stop stop-color="#5865F2" stop-opacity=".22"/>
-      <stop offset="1" stop-color="#5865F2" stop-opacity="0"/>
-    </radialGradient>
-    <clipPath id="frame"><rect x="1" y="1" width="998" height="238" rx="14"/></clipPath>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#8297CC" stroke-opacity=".08"/></pattern>
+    <clipPath id="bounds"><rect width="1000" height="96" rx="8"/></clipPath>
   </defs>
-  <g clip-path="url(#frame)">
-    <rect width="1000" height="240" fill="url(#background)"/>
-    <rect width="1000" height="240" fill="url(#grid)"/>
-    <ellipse cx="860" cy="68" rx="320" ry="200" fill="url(#glow)"/>
-    <ellipse cx="90" cy="220" rx="270" ry="150" fill="url(#glow)"/>
-    <g fill="none" stroke="#8193FF" stroke-opacity=".19" stroke-width="1.2">
-      <path d="M-55 204C70 122 103 129 177 194S318 285 451 230"/>
-      <path d="M-55 221C70 139 103 146 177 211S318 302 451 247"/>
-      <path d="M709 10C789 58 866 53 932 0S1044-35 1075 9"/>
-      <path d="M709 27C789 75 866 70 932 17S1044-18 1075 26"/>
-    </g>
-    <rect x="0" y="0" width="1000" height="4" fill="url(#accent)"/>
-    <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
-      <text x="500" y="57" font-size="12" font-weight="700" letter-spacing="3.6" fill="#A5B9EC">COMUNIDAD · COMPETICIÓN · DESARROLLO</text>
-      <text x="500" y="119" font-size="53" font-weight="800" letter-spacing="-1.6" fill="#F0F6FC">TS Community Brawl</text>
-      <rect x="459" y="138" width="82" height="3" rx="1.5" fill="url(#accent)"/>
-      <text x="500" y="175" font-size="19" font-weight="400" fill="#C5D1E6">Tecnología para una mejor experiencia en Brawl Stars</text>
-      <text x="500" y="207" font-size="12" font-weight="600" letter-spacing="1.7" fill="#95A9D4">TSCOMMUNITY.ES</text>
-    </g>
+  <g clip-path="url(#bounds)">
+    <path d="M0 0H1000V42C870 83 735 82 588 57S280 23 146 52 42 79 0 67Z" fill="url(#brand)" opacity=".32"/>
+    <path d="M0 0H1000V23C852 69 721 56 577 35S292 13 154 36 42 62 0 49Z" fill="url(#brand)" opacity=".55"/>
+    <path d="M0 0H1000V13C840 50 710 41 569 22S286 0 151 23 42 44 0 35Z" fill="url(#brand)"/>
+    <path d="M0 35C42 44 73 36 151 23S428 3 569 22 840 50 1000 13" fill="none" stroke="url(#highlight)" stroke-width="1.2"/>
   </g>
-  <rect x="1" y="1" width="998" height="238" rx="14" fill="none" stroke="#303C59"/>
 </svg>
