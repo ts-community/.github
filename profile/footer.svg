@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="64" viewBox="0 0 1000 64" role="presentation">
-  <defs><linearGradient id="brand" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#142C35"/><stop offset=".38" stop-color="#176B59"/><stop offset=".72" stop-color="#2363AA"/><stop offset="1" stop-color="#5865F2"/></linearGradient><clipPath id="bounds"><rect width="1000" height="64" rx="8"/></clipPath></defs>
-  <g clip-path="url(#bounds)">
-    <path d="M0 33C141 2 290 9 435 34S730 65 1000 10V64H0Z" fill="url(#brand)" opacity=".32"/>
-    <path d="M0 47C141 16 290 23 435 48S730 79 1000 24V64H0Z" fill="url(#brand)" opacity=".58"/>
-    <path d="M0 57C141 26 290 33 435 58S730 89 1000 34V64H0Z" fill="url(#brand)"/>
-  </g>
-</svg>

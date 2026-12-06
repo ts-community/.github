@@ -1,14 +1,8 @@
 <p align="center">
-  <img src="./banner.svg" width="100%" alt="" />
-</p>
-
-<p align="center">
   <a href="https://tscommunity.es">
-    <img src="./logo.webp" width="160" height="160" alt="Logo de TS Community Brawl" />
+    <img src="./banner.svg" width="100%" alt="TS Community Brawl" />
   </a>
 </p>
-
-<h1 align="center">TS Community Brawl</h1>
 
 <p align="center">
   Comunidad española de <strong>Brawl Stars</strong> en Discord.<br />
@@ -56,31 +50,27 @@ Nuestro objetivo es construir sistemas útiles, bien integrados y adaptados a la
 
 <sub>Procesamiento del lenguaje natural · scikit-learn · Inferencia offline</sub>
 
-### 💻 Web y servicios
+### 🌐 Web y servicios
 
-**[Web de TS Community Brawl](https://tscommunity.es)** — Portal oficial con información sobre la comunidad, clubes, equipo, competiciones, postulaciones y documentación.
+**[tscomunity.es](https://github.com/ts-community/tscomunity.es)** — Web oficial de TS Community Brawl: clubes, competiciones, postulaciones, documentación y acceso al panel del equipo. Desarrollada con Astro, TypeScript y Tailwind CSS.
 
-**TS-API** — Backend de integración entre la web y los sistemas de la comunidad.
+<sub><a href="https://tscommunity.es">Web oficial</a> · Repositorio privado</sub>
 
-**TSBot** — Ecosistema de herramientas orientadas a Brawl Stars y al juego competitivo.
+**[TS-API](https://github.com/ts-community/TS-API)** — API que conecta la web con los sistemas de TS y centraliza los datos de clubes, niveles, equipo y torneos. Desarrollada con TypeScript, Express y MongoDB.
 
-- **TSBot:** bot de Discord con utilidades de juego y sistemas competitivos.
-- **TSBot-Web:** plataforma web de información, estadísticas y herramientas.
-- **TSBot-API:** backend que proporciona los datos y servicios del ecosistema.
-
-<sub>Los repositorios de la web y de estos servicios son privados. Los proyectos públicos están enlazados directamente a su código y documentación.</sub>
+<sub>Repositorio privado</sub>
 
 <h2 align="center">🛠️ Stack tecnológico</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=javascript,typescript,python,rust,nodejs,discordjs,react,astro,tailwind,mongodb,git,linux&perline=6" alt="JavaScript, TypeScript, Python, Rust, Node.js, Discord.js, React, Astro, Tailwind CSS, MongoDB, Git y Linux" />
+  <img src="https://skillicons.dev/icons?i=javascript,typescript,python,nodejs,discordjs,astro,html,css,tailwind,express,mongodb,git,linux,pnpm&perline=7" alt="JavaScript, TypeScript, Python, Node.js, Discord.js, Astro, HTML, CSS, Tailwind CSS, Express, MongoDB, Git, Linux y pnpm" />
 </p>
 
 <h2 align="center">📊 GitHub</h2>
 
 <p align="center">
-  <img src="./stats.svg" width="370" alt="Actividad de desarrollo en los repositorios públicos" />
-  <img src="./languages.svg" width="370" alt="Lenguajes más utilizados en los repositorios públicos" />
+  <img src="./stats.svg" width="467" alt="Actividad de desarrollo en los repositorios públicos" />
+  <img src="./languages.svg" width="300" alt="Lenguajes más utilizados en los repositorios públicos" />
 </p>
 
 <p align="center">
@@ -100,13 +90,6 @@ Nuestro objetivo es construir sistemas útiles, bien integrados y adaptados a la
 </p>
 
 <p align="center">
-  <sub>Desarrollo y dirección de la organización: <a href="https://github.com/tumonulo">Tumonulo</a>.</sub>
-</p>
-
-<p align="center">
   <sub>TS Community Brawl es un proyecto de fans independiente, no afiliado a Supercell.<br />Cada repositorio se rige por sus propias condiciones de uso y licencia.</sub>
 </p>
 
-<p align="center">
-  <img src="./footer.svg" width="100%" alt="" />
-</p>
