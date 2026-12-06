@@ -1,8 +1,10 @@
 <p align="center">
   <a href="https://tscommunity.es">
-    <img src="./banner.svg" width="100%" alt="TS Community Brawl" />
+    <img src="./banner.gif" width="100%" alt="TS Community Brawl" />
   </a>
 </p>
+
+<h1 align="center">TS Community Brawl</h1>
 
 <p align="center">
   Comunidad española de <strong>Brawl Stars</strong> en Discord.<br />
@@ -52,29 +54,17 @@ Nuestro objetivo es construir sistemas útiles, bien integrados y adaptados a la
 
 ### 🌐 Web y servicios
 
-**[tscomunity.es](https://github.com/ts-community/tscomunity.es)** — Web oficial de TS Community Brawl: clubes, competiciones, postulaciones, documentación y acceso al panel del equipo. Desarrollada con Astro, TypeScript y Tailwind CSS.
+**[tacommunity.es](https://github.com/ts-community/tscomunity.es)** — Web oficial de TS Community Brawl: clubes, competiciones, postulaciones, documentación y acceso al panel del equipo. Desarrollada con Astro, TypeScript y Tailwind CSS.
 
-<sub><a href="https://tscommunity.es">Web oficial</a> · Repositorio privado</sub>
+<sub><a href="https://tscommunity.es">Web oficial</a></sub>
 
-**[TS-API](https://github.com/ts-community/TS-API)** — API que conecta la web con los sistemas de TS y centraliza los datos de clubes, niveles, equipo y torneos. Desarrollada con TypeScript, Express y MongoDB.
-
-<sub>Repositorio privado</sub>
-
-<h2 align="center">🛠️ Stack tecnológico</h2>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=javascript,typescript,python,nodejs,discordjs,astro,html,css,tailwind,express,mongodb,git,linux,pnpm&perline=7" alt="JavaScript, TypeScript, Python, Node.js, Discord.js, Astro, HTML, CSS, Tailwind CSS, Express, MongoDB, Git, Linux y pnpm" />
-</p>
+**[API-de-TS](https://github.com/ts-community/TS-API)** — API que conecta la web con los sistemas de TS y centraliza los datos de clubes, niveles, equipo y torneos. Desarrollada con TypeScript, Express y MongoDB.
 
 <h2 align="center">📊 GitHub</h2>
 
 <p align="center">
   <img src="./stats.svg" width="467" alt="Actividad de desarrollo en los repositorios públicos" />
   <img src="./languages.svg" width="300" alt="Lenguajes más utilizados en los repositorios públicos" />
-</p>
-
-<p align="center">
-  <sub>Estadísticas de los proyectos públicos, actualizadas mediante GitHub Actions.</sub>
 </p>
 
 <h2 align="center">📫 Comunidad y contacto</h2>
@@ -92,4 +82,3 @@ Nuestro objetivo es construir sistemas útiles, bien integrados y adaptados a la
 <p align="center">
   <sub>TS Community Brawl es un proyecto de fans independiente, no afiliado a Supercell.<br />Cada repositorio se rige por sus propias condiciones de uso y licencia.</sub>
 </p>
-
