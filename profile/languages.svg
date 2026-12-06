@@ -1,16 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="300" height="180" viewBox="0 0 300 180" role="img" aria-labelledby="title desc">
-<title id="title">Most Used Languages</title><desc id="desc">JavaScript: 66.1%, TypeScript: 18.5%, HTML: 11.8%, CSS: 2.8%, Python: 0.8%</desc>
-<style>
-.header{font:600 18px 'Segoe UI',Ubuntu,Arial,sans-serif;fill:#58A6FF}
-.stat{font:600 13px 'Segoe UI',Ubuntu,Arial,sans-serif;fill:#C3D1D9}
-.lang{font:400 11px 'Segoe UI',Ubuntu,Arial,sans-serif;fill:#C3D1D9}
-.row{animation:appear .5s ease-out both}
-.bar{animation:grow .9s ease-out both;transform-origin:25px 0}
-@keyframes appear{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}
-@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-@media(prefers-reduced-motion:reduce){.row,.bar{animation:none}}
-</style>
-<rect x=".5" y=".5" width="299" height="179" rx="6" fill="#0D1117"/>
-<text class="header" x="25" y="31">Most Used Languages</text>
-<defs><clipPath id="clip"><rect x="25" y="50" width="250" height="9" rx="4.5"/></clipPath></defs><rect x="25" y="50" width="250" height="9" rx="4.5" fill="#30363D"/><g clip-path="url(#clip)"><g class="bar"><rect x="25.00" y="50" width="165.17" height="9" fill="#F1E05A"/><rect x="190.17" y="50" width="46.27" height="9" fill="#3178C6"/><rect x="236.44" y="50" width="29.48" height="9" fill="#E34C26"/><rect x="265.92" y="50" width="6.96" height="9" fill="#563D7C"/><rect x="272.88" y="50" width="2.12" height="9" fill="#3572A5"/></g></g><g class="row" style="animation-delay:0ms"><circle cx="29" cy="81" r="4.5" fill="#F1E05A"/><text class="lang" x="39" y="85">JavaScript 66,1%</text></g><g class="row" style="animation-delay:80ms"><circle cx="29" cy="107" r="4.5" fill="#3178C6"/><text class="lang" x="39" y="111">TypeScript 18,5%</text></g><g class="row" style="animation-delay:160ms"><circle cx="29" cy="133" r="4.5" fill="#E34C26"/><text class="lang" x="39" y="137">HTML 11,8%</text></g><g class="row" style="animation-delay:240ms"><circle cx="159" cy="81" r="4.5" fill="#563D7C"/><text class="lang" x="169" y="85">CSS 2,8%</text></g><g class="row" style="animation-delay:320ms"><circle cx="159" cy="107" r="4.5" fill="#3572A5"/><text class="lang" x="169" y="111">Python 0,8%</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="165" viewBox="0 0 300 165" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Most Used Languages</title>
+  <desc id="desc">JavaScript 66.07%, TypeScript 18.51%, HTML 11.79%, CSS 2.78%, Python 0.85%</desc>
+  <style>
+    .header { font:600 18px 'Segoe UI',Ubuntu,Arial,sans-serif; fill:#58A6FF; }
+    .stat { font:700 14px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif; fill:#C3D1D9; }
+    .lang-name { font:400 11px 'Segoe UI',Ubuntu,Arial,sans-serif; fill:#C3D1D9; }
+    .icon { fill:#1F6FEB; }
+    .stagger { animation:fadeInAnimation .3s ease-in-out both; }
+    .bar { transform-origin:25px 55px; animation:growWidthAnimation .6s ease-in-out both; }
+    @keyframes fadeInAnimation { from { opacity:0; } to { opacity:1; } }
+    @keyframes growWidthAnimation { from { transform:scaleX(0); } to { transform:scaleX(1); } }
+    @media(prefers-reduced-motion:reduce) { .stagger,.bar { animation:none; } }
+  </style>
+  <rect x=".5" y=".5" width="299" height="164" rx="4.5" fill="#0D1117"/>
+  <text class="header" x="25" y="35">Most Used Languages</text>
+  <defs><clipPath id="rect-mask"><rect x="25" y="55" width="250" height="8" rx="4"/></clipPath></defs>
+  <g clip-path="url(#rect-mask)"><rect x="25" y="55" width="250" height="8" fill="#30363D"/><g class="bar"><rect x="25.00" y="55" width="165.17" height="8" fill="#F1E05A"/><rect x="190.17" y="55" width="46.27" height="8" fill="#3178C6"/><rect x="236.44" y="55" width="29.48" height="8" fill="#E34C26"/><rect x="265.92" y="55" width="6.96" height="8" fill="#563D7C"/><rect x="272.88" y="55" width="2.12" height="8" fill="#3572A5"/></g></g>
+<g class="stagger" style="animation-delay:450ms"><circle cx="30" cy="86" r="5" fill="#F1E05A"/><text class="lang-name" x="40" y="90">JavaScript 66.07%</text></g>
+<g class="stagger" style="animation-delay:600ms"><circle cx="30" cy="111" r="5" fill="#3178C6"/><text class="lang-name" x="40" y="115">TypeScript 18.51%</text></g>
+<g class="stagger" style="animation-delay:750ms"><circle cx="30" cy="136" r="5" fill="#E34C26"/><text class="lang-name" x="40" y="140">HTML 11.79%</text></g>
+<g class="stagger" style="animation-delay:450ms"><circle cx="160" cy="86" r="5" fill="#563D7C"/><text class="lang-name" x="170" y="90">CSS 2.78%</text></g>
+<g class="stagger" style="animation-delay:600ms"><circle cx="160" cy="111" r="5" fill="#3572A5"/><text class="lang-name" x="170" y="115">Python 0.85%</text></g>
 </svg>

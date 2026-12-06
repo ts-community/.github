@@ -1,46 +1,60 @@
 "use strict";
 
-// Organization stats — generated from public repositories only.
+// Profile cards based on the visual style of Tumonulo’s personal profile.
+
+const ICONS = ["<path fill-rule=\"evenodd\" d=\"M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25zm0 2.445L6.615 5.5a.75.75 0 01-.564.41l-3.097.45 2.24 2.184a.75.75 0 01.216.664l-.528 3.084 2.769-1.456a.75.75 0 01.698 0l2.77 1.456-.53-3.084a.75.75 0 01.216-.664l2.24-2.183-3.096-.45a.75.75 0 01-.564-.41L8 2.694v.001z\"/>","<path fill-rule=\"evenodd\" d=\"M1.643 3.143L.427 1.927A.25.25 0 000 2.104V5.75c0 .138.112.25.25.25h3.646a.25.25 0 00.177-.427L2.715 4.215a6.5 6.5 0 11-1.18 4.458.75.75 0 10-1.493.154 8.001 8.001 0 101.6-5.684zM7.75 4a.75.75 0 01.75.75v2.992l2.028.812a.75.75 0 01-.557 1.392l-2.5-1A.75.75 0 017 8.25v-3.5A.75.75 0 017.75 4z\"/>","<path fill-rule=\"evenodd\" d=\"M7.177 3.073L9.573.677A.25.25 0 0110 .854v4.792a.25.25 0 01-.427.177L7.177 3.427a.25.25 0 010-.354zM3.75 2.5a.75.75 0 100 1.5.75.75 0 000-1.5zm-2.25.75a2.25 2.25 0 113 2.122v5.256a2.251 2.251 0 11-1.5 0V5.372A2.25 2.25 0 011.5 3.25zM11 2.5h-1V4h1a1 1 0 011 1v5.628a2.251 2.251 0 101.5 0V5A2.5 2.5 0 0011 2.5zm1 10.25a.75.75 0 111.5 0 .75.75 0 01-1.5 0zM3.75 12a.75.75 0 100 1.5.75.75 0 000-1.5z\"/>","<path fill-rule=\"evenodd\" d=\"M8 1.5a6.5 6.5 0 100 13 6.5 6.5 0 000-13zM0 8a8 8 0 1116 0A8 8 0 010 8zm9 3a1 1 0 11-2 0 1 1 0 012 0zm-.25-6.25a.75.75 0 00-1.5 0v3.5a.75.75 0 001.5 0v-3.5z\"/>","<path fill-rule=\"evenodd\" d=\"M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 110-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 01-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1V9h-8c-.356 0-.694.074-1 .208V2.5a1 1 0 011-1h8zM5 12.25v3.25a.25.25 0 00.4.2l1.45-1.087a.25.25 0 01.3 0L8.6 15.7a.25.25 0 00.4-.2v-3.25a.25.25 0 00-.25-.25h-3.5a.25.25 0 00-.25.25z\"/>"];
 
 function esc(v){return String(v??"—").replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;");}
 
-function frame(w,title,desc,body){return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="180" viewBox="0 0 ${w} 180" role="img" aria-labelledby="title desc">
-<title id="title">${esc(title)}</title><desc id="desc">${esc(desc)}</desc>
-<style>
-.header{font:600 18px 'Segoe UI',Ubuntu,Arial,sans-serif;fill:#58A6FF}
-.stat{font:600 13px 'Segoe UI',Ubuntu,Arial,sans-serif;fill:#C3D1D9}
-.lang{font:400 11px 'Segoe UI',Ubuntu,Arial,sans-serif;fill:#C3D1D9}
-.row{animation:appear .5s ease-out both}
-.bar{animation:grow .9s ease-out both;transform-origin:25px 0}
-@keyframes appear{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}
-@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-@media(prefers-reduced-motion:reduce){.row,.bar{animation:none}}
-</style>
-<rect x=".5" y=".5" width="${w-1}" height="179" rx="6" fill="#0D1117"/>
-<text class="header" x="25" y="31">${esc(title)}</text>
+function frame(w,title,description,body){return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="165" viewBox="0 0 ${w} 165" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">${esc(title)}</title>
+  <desc id="desc">${esc(description)}</desc>
+  <style>
+    .header { font:600 18px 'Segoe UI',Ubuntu,Arial,sans-serif; fill:#58A6FF; }
+    .stat { font:700 14px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif; fill:#C3D1D9; }
+    .lang-name { font:400 11px 'Segoe UI',Ubuntu,Arial,sans-serif; fill:#C3D1D9; }
+    .icon { fill:#1F6FEB; }
+    .stagger { animation:fadeInAnimation .3s ease-in-out both; }
+    .bar { transform-origin:25px 55px; animation:growWidthAnimation .6s ease-in-out both; }
+    @keyframes fadeInAnimation { from { opacity:0; } to { opacity:1; } }
+    @keyframes growWidthAnimation { from { transform:scaleX(0); } to { transform:scaleX(1); } }
+    @media(prefers-reduced-motion:reduce) { .stagger,.bar { animation:none; } }
+  </style>
+  <rect x=".5" y=".5" width="${w-1}" height="164" rx="4.5" fill="#0D1117"/>
 ${body}
 </svg>\n`;}
 
 function statsSvg(s){
  const rows=[
- ["Estrellas",s.stars,'<path d="m8 1.5 2 4.1 4.5.6-3.3 3.2.8 4.5L8 11.8l-4 2.1.8-4.5L1.5 6.2l4.5-.6Z"/>'],
- ["Commits",s.commits,'<circle cx="8" cy="8" r="3.5"/><path d="M1 8h3.5m7 0H15"/>'],
- ["Pull requests",s.pull_requests,'<circle cx="4" cy="3" r="2"/><circle cx="4" cy="13" r="2"/><circle cx="12" cy="13" r="2"/><path d="M4 5v6m8 0V6a3 3 0 0 0-3-3H8m2-2L8 3l2 2"/>'],
- ["Issues",s.issues,'<circle cx="8" cy="8" r="6.5"/><path d="M8 4.5v4m0 2.5h.01"/>'],
- ["Forks",s.forks,'<circle cx="4" cy="3" r="2"/><circle cx="12" cy="3" r="2"/><circle cx="8" cy="13" r="2"/><path d="M4 5v1a3 3 0 0 0 3 3h2a3 3 0 0 0 3-3V5m-4 4v2"/>']
+ ["Total Stars Earned",s.stars,ICONS[0]],
+ ["Total Commits",s.commits,ICONS[1]],
+ ["Total PRs",s.pull_requests,ICONS[2]],
+ ["Total Issues",s.issues,ICONS[3]],
+ ["Total Forks",s.forks,'<path fill-rule="evenodd" d="M5 5.372a2.25 2.25 0 1 0-1.5 0V7.25A2.75 2.75 0 0 0 6.25 10h1v.628a2.25 2.25 0 1 0 1.5 0V10h1A2.75 2.75 0 0 0 12.5 7.25V5.372a2.25 2.25 0 1 0-1.5 0V7.25A1.25 1.25 0 0 1 9.75 8.5h-3.5A1.25 1.25 0 0 1 5 7.25V5.372zM4.25 2.5a.75.75 0 1 1 0 1.5.75.75 0 0 1 0-1.5zm7.5 0a.75.75 0 1 1 0 1.5.75.75 0 0 1 0-1.5zM8 12a.75.75 0 1 1 0 1.5.75.75 0 0 1 0-1.5z"/>']
  ];
- const content=rows.map(([label,val,icon],i)=>{const y=53+i*23;return `<g class="row" style="animation-delay:${i*85}ms"><g transform="translate(25 ${y-12})" stroke="#1F6FEB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none">${icon}</g><text class="stat" x="50" y="${y}">${label}:</text><text class="stat" x="245" y="${y}" text-anchor="end">${esc(Number.isFinite(val)?val.toLocaleString("es-ES"):val)}</text></g>`;}).join("\n");
- const count=Number.isFinite(s.repositories)?s.repositories.toLocaleString("es-ES"):"—";
- const ring=`<g class="row" style="animation-delay:200ms"><circle cx="382" cy="93" r="45" fill="none" stroke="#58A6FF" stroke-opacity=".2" stroke-width="5"/><circle cx="382" cy="93" r="45" fill="none" stroke="#58A6FF" stroke-width="2"/><text x="382" y="99" text-anchor="middle" font-family="Segoe UI, Arial" font-size="30" font-weight="700" fill="#C3D1D9">${esc(count)}</text><text x="382" y="117" text-anchor="middle" class="lang">repos públicos</text></g>`;
- return frame(467,"GitHub Stats",rows.map(([n,v])=>n+": "+v).concat("Repositorios: "+count).join(", "),content+"\n"+ring);
+ const content=rows.map(([name,value,icon],i)=>`  <g class="stagger" style="animation-delay:${450+i*150}ms" transform="translate(25 ${25+i*25})">
+    <svg class="icon" width="16" height="16" viewBox="0 0 16 16">${icon}</svg>
+    <text class="stat" x="25" y="12.5">${esc(name)}:</text>
+    <text class="stat" x="224" y="12.5">${esc(value)}</text>
+  </g>`).join("\n");
+ const ring=`  <g class="stagger" style="animation-delay:450ms">
+    <circle cx="380.5" cy="80.5" r="40" fill="none" stroke="#58A6FF" stroke-opacity=".2" stroke-width="6"/>
+    <text x="380.5" y="89" text-anchor="middle" font-family="Segoe UI, Ubuntu, Arial, sans-serif" font-size="28" font-weight="800" fill="#C3D1D9">${esc(s.repositories)}</text>
+    <text class="lang-name" x="380.5" y="136" text-anchor="middle">Repositories</text>
+  </g>`;
+ return frame(467,"TS Community Brawl GitHub Stats",rows.map(([name,value])=>name+": "+value).join(", ")+", Repositories: "+s.repositories,content+"\n"+ring);
 }
 
 function languagesSvg(languages){
- const valid=languages.filter(x=>Number.isFinite(x.percent)&&x.percent>0);const shown=valid.slice(0,5);const other=Math.max(0,100-shown.reduce((sum,x)=>sum+x.percent,0));if(shown.length&&other>=.05)shown.push({name:"Otros",percent:other,color:"#8B949E"});let x=25;
+ const shown=languages.filter(l=>Number.isFinite(l.percent)&&l.percent>0).slice(0,6);
  const color=l=>/^#[0-9a-f]{6}$/i.test(l.color)?l.color:"#8B949E";
- const bars=shown.map(l=>{let w=250*l.percent/100;let b=`<rect x="${x.toFixed(2)}" y="50" width="${w.toFixed(2)}" height="9" fill="${color(l)}"/>`;x+=w;return b;}).join("");
- const labels=shown.map((l,i)=>{const x=25+Math.floor(i/3)*130,y=85+(i%3)*26;return `<g class="row" style="animation-delay:${i*80}ms"><circle cx="${x+4}" cy="${y-4}" r="4.5" fill="${color(l)}"/><text class="lang" x="${x+14}" y="${y}">${esc(l.name)} ${l.percent.toLocaleString("es-ES",{minimumFractionDigits:1,maximumFractionDigits:1})}%</text></g>`;}).join("");
- return frame(300,"Most Used Languages",shown.map(l=>l.name+": "+l.percent.toFixed(1)+"%").join(", "),`<defs><clipPath id="clip"><rect x="25" y="50" width="250" height="9" rx="4.5"/></clipPath></defs><rect x="25" y="50" width="250" height="9" rx="4.5" fill="#30363D"/><g clip-path="url(#clip)"><g class="bar">${bars}</g></g>${labels}`);
+ let x=25;
+ const bars=shown.map(l=>{const width=250*l.percent/100;const b=`<rect x="${x.toFixed(2)}" y="55" width="${width.toFixed(2)}" height="8" fill="${color(l)}"/>`;x+=width;return b;}).join("");
+ const labels=shown.map((l,i)=>{const cx=25+Math.floor(i/3)*130,cy=86+(i%3)*25;return `<g class="stagger" style="animation-delay:${450+(i%3)*150}ms"><circle cx="${cx+5}" cy="${cy}" r="5" fill="${color(l)}"/><text class="lang-name" x="${cx+15}" y="${cy+4}">${esc(l.name)} ${l.percent.toFixed(2)}%</text></g>`;}).join("\n");
+ return frame(300,"Most Used Languages",shown.map(l=>l.name+" "+l.percent.toFixed(2)+"%").join(", "),`  <text class="header" x="25" y="35">Most Used Languages</text>
+  <defs><clipPath id="rect-mask"><rect x="25" y="55" width="250" height="8" rx="4"/></clipPath></defs>
+  <g clip-path="url(#rect-mask)"><rect x="25" y="55" width="250" height="8" fill="#30363D"/><g class="bar">${bars}</g></g>
+${labels}`);
 }
 
 module.exports = { statsSvg, languagesSvg };

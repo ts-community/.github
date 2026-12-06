@@ -1,10 +1,8 @@
 <p align="center">
   <a href="https://tscommunity.es">
-    <img src="./banner.gif" width="100%" alt="TS Community Brawl" />
+    <img src="./banner.svg" width="100%" alt="TS Community Brawl" />
   </a>
 </p>
-
-<h1 align="center">TS Community Brawl</h1>
 
 <p align="center">
   Comunidad española de <strong>Brawl Stars</strong> en Discord.<br />
@@ -63,8 +61,8 @@ Nuestro objetivo es construir sistemas útiles, bien integrados y adaptados a la
 <h2 align="center">📊 GitHub</h2>
 
 <p align="center">
-  <img src="./stats.svg" width="467" alt="Actividad de desarrollo en los repositorios públicos" />
-  <img src="./languages.svg" width="300" alt="Lenguajes más utilizados en los repositorios públicos" />
+  <img src="./stats.svg" width="495" alt="Actividad de desarrollo en los repositorios públicos" />
+  <img src="./languages.svg" width="330" alt="Lenguajes más utilizados en los repositorios públicos" />
 </p>
 
 <h2 align="center">📫 Comunidad y contacto</h2>
