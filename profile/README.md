@@ -1,8 +1,14 @@
 <p align="center">
+  <img src="./banner.gif" width="100%" alt="" />
+</p>
+
+<p align="center">
   <a href="https://tscommunity.es">
-    <img src="./banner.svg" width="100%" alt="TS Community Brawl" />
+    <img src="./logo.webp" width="156" alt="Logo de TS Community Brawl" />
   </a>
 </p>
+
+<h1 align="center">TS Community Brawl</h1>
 
 <p align="center">
   Comunidad española de <strong>Brawl Stars</strong> en Discord.<br />
