@@ -19,12 +19,32 @@ function frame(w,title,description,body){return `<svg xmlns="http://www.w3.org/2
     @keyframes fadeInAnimation { from { opacity:0; } to { opacity:1; } }
     @keyframes growWidthAnimation { from { transform:scaleX(0); } to { transform:scaleX(1); } }
     @media(prefers-reduced-motion:reduce) { .stagger,.bar { animation:none; } }
+    .rank-circle { animation:rankAnimation 1s ease-in-out both; }
+    .rank-text { animation:fadeInAnimation .3s ease-in-out both; }
+    @keyframes rankAnimation { from { stroke-dashoffset:251.327; } }
+    @media(prefers-reduced-motion:reduce) { .rank-circle,.rank-text { animation:none; } }
   </style>
   <rect x=".5" y=".5" width="${w-1}" height="164" rx="4.5" fill="#0D1117"/>
 ${body}
 </svg>\n`;}
 
+// Adapted from github-readme-stats/src/calculateRank.js (MIT).
+// Uses aggregate public repository data, not a measured organization percentile.
+// All-time commits use the 1000 median; unavailable reviews/followers contribute zero.
+function activityRank(s) {
+ const exp = x => 1 - 2 ** (-Math.max(0, x));
+ const stars = Math.max(0, Number(s.stars) || 0);
+ const score = (2 * exp((Number(s.commits) || 0) / 1000)
+  + 3 * exp((Number(s.pull_requests) || 0) / 50)
+  + exp((Number(s.issues) || 0) / 25) + 4 * stars / (50 + stars)) / 12;
+ const percentile = 100 * (1 - score);
+ const thresholds = [1,12.5,25,37.5,50,62.5,75,87.5,100];
+ const levels = ["S","A+","A","A-","B+","B","B-","C+","C"];
+ return {level:levels[thresholds.findIndex(t=>percentile<=t)], offset:(2*Math.PI*40*(1-score)).toFixed(3)};
+}
+
 function statsSvg(s){
+ const rank=activityRank(s);
  const rows=[
  ["Total Stars Earned",s.stars,ICONS[0]],
  ["Total Commits",s.commits,ICONS[1]],
@@ -37,13 +57,13 @@ function statsSvg(s){
     <text class="stat" x="25" y="12.5">${esc(name)}:</text>
     <text class="stat" x="224" y="12.5">${esc(value)}</text>
   </g>`).join("\n");
- const ring=`  <g class="stagger" style="animation-delay:450ms">
-    <circle cx="380.5" cy="82.5" r="40" fill="none" stroke="#58A6FF" stroke-opacity=".24" stroke-width="6"/>
-    <g transform="translate(372.5 53)" class="icon">${ICONS[4]}</g>
-    <text x="380.5" y="98" text-anchor="middle" font-family="Segoe UI, Ubuntu, Arial, sans-serif" font-size="28" font-weight="800" fill="#C3D1D9">${esc(s.repositories)}</text>
-    <text class="lang-name" x="380.5" y="139" text-anchor="middle">Repositories</text>
+ const ring=`  <g transform="translate(380.5 80.5)">
+    <circle r="40" fill="none" stroke="#58A6FF" stroke-opacity=".2" stroke-width="6"/>
+    <circle class="rank-circle" r="40" fill="none" stroke="#58A6FF" stroke-opacity=".8" stroke-width="6" stroke-linecap="round" stroke-dasharray="251.327" stroke-dashoffset="${rank.offset}" transform="rotate(-90)"/>
+    <text class="rank-text" y="1" text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, Ubuntu, Arial, sans-serif" font-size="24" font-weight="800" fill="#C3D1D9">${rank.level}</text>
+    <title>Estimated activity rank (public repositories)</title>
   </g>`;
- return frame(467,"TS Community Brawl GitHub Stats",rows.map(([name,value])=>name+": "+value).join(", ")+", Repositories: "+s.repositories,content+"\n"+ring);
+ return frame(467,"TS Community Brawl GitHub Stats",rows.map(([name,value])=>name+": "+value).join(", ")+", Estimated activity rank: "+rank.level,content+"\n"+ring);
 }
 
 function languagesSvg(languages){

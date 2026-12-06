@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="467" height="165" viewBox="0 0 467 165" fill="none" role="img" aria-labelledby="title desc">
   <title id="title">TS Community Brawl GitHub Stats</title>
-  <desc id="desc">Total Stars Earned: 12, Total Commits: 405, Total PRs: 0, Total Issues: 0, Total Forks: 1, Repositories: 4</desc>
+  <desc id="desc">Total Stars Earned: 12, Total Commits: 405, Total PRs: 0, Total Issues: 0, Total Forks: 1, Estimated activity rank: C</desc>
   <style>
     .header { font:600 18px 'Segoe UI',Ubuntu,Arial,sans-serif; fill:#58A6FF; }
     .stat { font:700 14px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif; fill:#C3D1D9; }
@@ -11,6 +11,10 @@
     @keyframes fadeInAnimation { from { opacity:0; } to { opacity:1; } }
     @keyframes growWidthAnimation { from { transform:scaleX(0); } to { transform:scaleX(1); } }
     @media(prefers-reduced-motion:reduce) { .stagger,.bar { animation:none; } }
+    .rank-circle { animation:rankAnimation 1s ease-in-out both; }
+    .rank-text { animation:fadeInAnimation .3s ease-in-out both; }
+    @keyframes rankAnimation { from { stroke-dashoffset:251.327; } }
+    @media(prefers-reduced-motion:reduce) { .rank-circle,.rank-text { animation:none; } }
   </style>
   <rect x=".5" y=".5" width="466" height="164" rx="4.5" fill="#0D1117"/>
   <g class="stagger" style="animation-delay:450ms" transform="translate(25 25)">
@@ -38,10 +42,10 @@
     <text class="stat" x="25" y="12.5">Total Forks:</text>
     <text class="stat" x="224" y="12.5">1</text>
   </g>
-  <g class="stagger" style="animation-delay:450ms">
-    <circle cx="380.5" cy="82.5" r="40" fill="none" stroke="#58A6FF" stroke-opacity=".24" stroke-width="6"/>
-    <g transform="translate(372.5 53)" class="icon"><path fill-rule="evenodd" d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 110-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 01-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1V9h-8c-.356 0-.694.074-1 .208V2.5a1 1 0 011-1h8zM5 12.25v3.25a.25.25 0 00.4.2l1.45-1.087a.25.25 0 01.3 0L8.6 15.7a.25.25 0 00.4-.2v-3.25a.25.25 0 00-.25-.25h-3.5a.25.25 0 00-.25.25z"/></g>
-    <text x="380.5" y="98" text-anchor="middle" font-family="Segoe UI, Ubuntu, Arial, sans-serif" font-size="28" font-weight="800" fill="#C3D1D9">4</text>
-    <text class="lang-name" x="380.5" y="139" text-anchor="middle">Repositories</text>
+  <g transform="translate(380.5 80.5)">
+    <circle r="40" fill="none" stroke="#58A6FF" stroke-opacity=".2" stroke-width="6"/>
+    <circle class="rank-circle" r="40" fill="none" stroke="#58A6FF" stroke-opacity=".8" stroke-width="6" stroke-linecap="round" stroke-dasharray="251.327" stroke-dashoffset="224.860" transform="rotate(-90)"/>
+    <text class="rank-text" y="1" text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, Ubuntu, Arial, sans-serif" font-size="24" font-weight="800" fill="#C3D1D9">C</text>
+    <title>Estimated activity rank (public repositories)</title>
   </g>
 </svg>

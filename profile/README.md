@@ -55,7 +55,7 @@ TS Community Brawl reúne a jugadores de Brawl Stars a través de clubes, evento
 
 ### 🌐 Web y servicios
 
-**[tacommunity.es](https://github.com/ts-community/tscomunity.es)** — Web oficial de TS Community Brawl: clubes, competiciones, postulaciones, documentación y acceso al panel del equipo. Desarrollada con Astro, TypeScript y Tailwind CSS.
+**[tscommunity.es](https://github.com/ts-community/tscomunity.es)** — Web oficial de TS Community Brawl: clubes, competiciones, postulaciones, documentación y acceso al panel del equipo. Desarrollada con Astro, TypeScript y Tailwind CSS.
 
 <sub><a href="https://tscommunity.es">Web oficial</a></sub>
 
