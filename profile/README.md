@@ -6,8 +6,7 @@
 
 <p align="center">
   Comunidad española de <strong>Brawl Stars</strong> en Discord.<br />
-  Desarrollamos nuestros propios bots, aplicaciones web y sistemas competitivos<br />
-  para mejorar la experiencia de la comunidad.
+  Desarrollamos software propio para mejorar la experiencia de nuestros miembros.
 </p>
 
 <p align="center">
@@ -24,9 +23,7 @@
 
 <h2 align="center">🌐 Sobre nosotros</h2>
 
-TS Community Brawl reúne a jugadores de Brawl Stars en torno a clubes, eventos y competiciones. Más allá de Discord, desarrollamos un ecosistema de software propio que conecta la actividad de la comunidad con sus herramientas de gestión, estadísticas y juego competitivo.
-
-Nuestro objetivo es construir sistemas útiles, bien integrados y adaptados a las necesidades reales de nuestros miembros.
+TS Community Brawl reúne a jugadores de Brawl Stars a través de clubes, eventos y competiciones. Nuestros proyectos conectan la actividad de Discord con herramientas de gestión, progresión, estadísticas y juego competitivo.
 
 <h2 align="center">🚀 Nuestros proyectos</h2>
 
